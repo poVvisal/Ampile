@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import MobileActions from "../components/MobileActions.astro";
+import Hero from "../components/Hero.astro";
+import DetailsStrip from "../components/DetailsStrip.astro";
+import PopularDishes from "../components/PopularDishes.astro";
+import Gallery from "../components/Gallery.astro";
+import About from "../components/About.astro";
+import LocationHours from "../components/LocationHours.astro";
+import Footer from "../components/Footer.astro";
+import { restaurantInfo } from "../data/restaurant";
+---
+
+<BaseLayout
+  title={`${restaurantInfo.nameEn} — ${restaurantInfo.nameKm}`}
+  description={`${restaurantInfo.nameEn} — Khmer home-style cooking in Phnom Penh. ${restaurantInfo.address}. Open ${restaurantInfo.hours}.`}
+>
+  <Header />
+  <main class="pb-16 md:pb-0">
+    <Hero />
+    <DetailsStrip />
+    <PopularDishes />
+    <Gallery />
+    <About />
+    <LocationHours />
+  </main>
+  <Footer />
+  <MobileActions />
+</BaseLayout>

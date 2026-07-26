@@ -1,0 +1,65 @@
+---
+import { restaurantInfo } from "../data/restaurant";
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-charcoal text-white py-12 md:py-16 pb-24 md:pb-16">
+  <div class="mx-auto max-w-7xl px-4">
+    <div class="grid gap-12 md:grid-cols-4">
+      <div class="md:col-span-1 text-center md:text-left">
+        <p class="font-bold text-xl">{restaurantInfo.nameEn}</p>
+        <p class="font-khmer text-base text-white/60 mt-1">{restaurantInfo.nameKm}</p>
+        <p class="mt-4 text-sm text-white/40 leading-relaxed max-w-xs mx-auto md:mx-0">
+          Khmer home-style cooking in central Phnom Penh. Serving everyday local favorites daily.
+        </p>
+      </div>
+
+      <div class="text-center md:text-left">
+        <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-4">Location</p>
+        <address class="not-italic text-sm text-white/70 leading-relaxed">
+          <p>{restaurantInfo.address}</p>
+          <p class="mt-1">Phnom Penh, Cambodia</p>
+          <a
+            href={restaurantInfo.mapsLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block mt-3 text-chili font-medium hover:underline decoration-2 underline-offset-4"
+          >
+            Get Directions
+          </a>
+        </address>
+      </div>
+
+      <div class="text-center md:text-left">
+        <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-4">Contact</p>
+        <div class="text-sm text-white/70 space-y-3">
+          <div>
+            <p class="text-xs text-white/40 mb-0.5">Primary</p>
+            <a href={`tel:${restaurantInfo.phonePrimary.replace(/\s+/g, "")}`} class="font-medium text-white hover:text-chili transition-colors">
+              {restaurantInfo.phonePrimary}
+            </a>
+          </div>
+          <div>
+            <p class="text-xs text-white/40 mb-0.5">Alternate</p>
+            <a href={`tel:${restaurantInfo.phoneAlternate.replace(/\s+/g, "")}`} class="text-white/80 hover:text-chili transition-colors">
+              {restaurantInfo.phoneAlternate}
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center md:text-left">
+        <p class="text-xs font-semibold uppercase tracking-widest text-sage mb-4">Hours</p>
+        <div class="text-sm text-white/70">
+          <p class="font-medium text-white">{restaurantInfo.hours}</p>
+          <p class="mt-4 text-xs text-white/40 italic">Stop by for lunch or dinner.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/30">
+      <p>&copy; {currentYear} {restaurantInfo.nameEn}. All rights reserved.</p>
+      <p>Locally owned and operated in Phnom Penh.</p>
+    </div>
+  </div>
+</footer>

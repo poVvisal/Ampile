@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-rice text-charcoal font-sans;
+    min-height: 100dvh;
+  }
+
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-chili;
+  }
+}
+
+@layer components {
+  .font-khmer {
+    font-family: "Noto Sans Khmer", system-ui, sans-serif;
+  }
+}

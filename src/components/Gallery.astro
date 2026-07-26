@@ -1,0 +1,80 @@
+---
+import { restaurantInfo } from "../data/restaurant";
+---
+
+<section id="gallery" class="py-16 md:py-20 bg-white">
+  <div class="mx-auto max-w-7xl px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-2xl md:text-3xl font-bold text-charcoal mb-2">Our Restaurant</h2>
+      <p class="text-sm text-charcoal/60 max-w-md mx-auto">
+        A look inside Vannak Tasty Plates. We serve fresh Khmer meals daily in a warm, family-friendly environment.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+      <div class="space-y-4 md:space-y-6">
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-square">
+          <img
+            src="/images/store-front.jpg"
+            alt="Vannak Tasty Plates storefront in Phnom Penh"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-[3/4]">
+          <img
+            src="/images/kuy-teav.jpg"
+            alt="Traditional Kuy Teav noodle soup"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            width="600"
+            height="800"
+          />
+        </div>
+      </div>
+
+      <div class="space-y-4 md:space-y-6 md:pt-12">
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-[4/5]">
+          <img
+            src="/images/full-meal.jpg"
+            alt="A full spread of Khmer dishes at Vannak Tasty Plates"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            width="600"
+            height="750"
+          />
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-square">
+          <img
+            src="/images/grilled-fish.jpg"
+            alt="Grilled fish prepared Khmer style"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+      </div>
+
+      <div class="hidden md:block space-y-6">
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-square">
+          <img
+            src="/images/vegetable-hot-pot.jpg"
+            alt="Fresh vegetable hot pot"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            loading="lazy"
+            width="600"
+            height="600"
+          />
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl bg-charcoal/5 aspect-[3/4]">
+          <div class="absolute inset-0 flex items-center justify-center p-6 text-center bg-chili/5">
+             <p class="text-charcoal/80 font-medium italic">"Everyday Khmer dishes served for lunch and dinner."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
